@@ -1,0 +1,9 @@
+httpstan-4.13.0/*
+.env
+build/*
+.claude/*
+.venv/*
+*.pyc
+*.tar.gz
+
+
